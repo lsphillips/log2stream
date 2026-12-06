@@ -92,13 +92,13 @@ logger.warn('This is a warning message.',
 
 There are 5 predefined levels of severity a log record can have:
 
-| Level | Corresponding logger method    | Description                                                      |
-| ----- | ------------------------------ | ---------------------------------------------------------------- |
-| Fatal | `logger.fatal()`               | Severe errors that may stop the application from running.        |
-| Error | `logger.error()`               | Errors that wouldn't normally stop the application from running. |
-| Warn  | `logger.warn()`                | Potentially harmful situations.                                  |
-| Info  | `logger.info()`                | Progress of an application.                                      |
-| Debug | `logger.debug()`               | Details useful for debugging an application.                     |
+| Level | Corresponding logger method | Description                                                      |
+| ----- | --------------------------- | ---------------------------------------------------------------- |
+| Fatal | `logger.fatal()`            | Severe errors that may stop the application from running.        |
+| Error | `logger.error()`            | Errors that wouldn't normally stop the application from running. |
+| Warn  | `logger.warn()`             | Potentially harmful situations.                                  |
+| Info  | `logger.info()`             | Progress of an application.                                      |
+| Debug | `logger.debug()`            | Details useful for debugging an application.                     |
 
 These levels are all exposed via the `log2stream.Level` type.
 
@@ -174,7 +174,7 @@ This module is available through the Node Package Manager (NPM):
 npm install log2stream
 ```
 
-**Please Note:** Versions of Node lower than **v12.0.0** are not supported.
+**Please Note:** Versions of Node lower than **v22.0.0** are not supported.
 
 ## Development
 
@@ -194,7 +194,7 @@ This module also has a robust test suite:
 npm test
 ```
 
-This includes a code quality check using ESLint. Please refer to the `eslint.config.js` files to familiar yourself with the rules.
+This includes a code quality powered by Oxlint.
 
 ## License
 

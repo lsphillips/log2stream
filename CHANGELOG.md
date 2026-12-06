@@ -2,6 +2,12 @@
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 4.0.0 - 2026-12-06
+
+### Changed
+
+- Updated the minimum required Node.js version to `22`.
+
 ## 3.1.2 - 2024-05-26
 
 ### Changed
